@@ -1,16 +1,25 @@
-## Hi there 👋
 
-<!--
-**VarunGanji-VG/VarunGanji-VG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Varun Ganji 👋
 
-Here are some ideas to get you started:
+### DevOps Engineer | Site Reliability Engineer | Cloud Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Passionate about building reliable, scalable, and secure cloud infrastructure through automation, continuous delivery, and modern DevOps practices.
+
+## 🚀 About Me
+
+- ☁️ Experienced in cloud infrastructure, DevOps, and production support.
+- ⚙️ Working with AWS, Kubernetes, Docker, Terraform, and CI/CD pipelines.
+- 🔧 Passionate about infrastructure automation, system reliability, and cloud optimization.
+- 📊 Experienced in monitoring, observability, incident management, and root cause analysis.
+- 🎓 Master's degree in Cloud Computing.
+- 🌱 Currently expanding my knowledge of Kubernetes, GitOps, and Platform Engineering.
+- 📍 Based in Salt Lake City, Utah, USA.
+- 💼 Open to DevOps, SRE, Cloud, and Platform Engineering opportunities.
+- 📫 How to reach me : itsvarunganji7@gmail.com
+
+ View Portfolio Repository : https://varunganji-vg.github.io/varunganji.github.io/
+
+### 💡 Automate Everything. Build for Reliability. Keep Learning.
+
+Thanks for visiting my profile!
+
